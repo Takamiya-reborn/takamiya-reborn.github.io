@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-01T07:13:53.933Z",
+  "generatedAt": "2026-12-01T16:31:46.299Z",
   "userSlug": "takamiya",
   "solved": {
     "easy": 229,
-    "medium": 343,
+    "medium": 344,
     "hard": 87
   },
   "attempting": 2,
   "total": {
     "easy": 1099,
     "medium": 2352,
-    "hard": 1065
+    "hard": 1066
   }
 }
