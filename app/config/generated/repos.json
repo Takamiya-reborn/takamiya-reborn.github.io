@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T16:31:49.823Z",
+  "generatedAt": "2026-12-02T08:13:21.353Z",
   "user": "Takamiya-reborn",
   "repos": [
     {
@@ -9,13 +9,24 @@
       "homepage": "",
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-12-01T16:17:42Z",
+      "pushed_at": "2026-12-02T07:04:38Z",
       "language": "Python",
       "topics": [
         "autotask",
         "game-scripts",
         "opencv"
       ]
+    },
+    {
+      "name": "takamiya-reborn.github.io",
+      "description": "Personal page",
+      "html_url": "https://github.com/Takamiya-reborn/takamiya-reborn.github.io",
+      "homepage": "https://takamiya-reborn.github.io/",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-01T16:31:51Z",
+      "language": "Vue",
+      "topics": []
     },
     {
       "name": "Wolffia",
@@ -44,17 +55,6 @@
         "agent",
         "arxiv"
       ]
-    },
-    {
-      "name": "takamiya-reborn.github.io",
-      "description": "Personal page",
-      "html_url": "https://github.com/Takamiya-reborn/takamiya-reborn.github.io",
-      "homepage": "https://takamiya-reborn.github.io/",
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-12-01T07:13:58Z",
-      "language": "Vue",
-      "topics": []
     },
     {
       "name": "SIREN",
