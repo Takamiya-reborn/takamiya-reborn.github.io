@@ -1,12 +1,8 @@
 {
-  "generatedAt": "2026-12-03T18:26:03.781Z",
+  "generatedAt": "2026-12-04T01:23:14.734Z",
   "user": "Takamiya-reborn",
-  "total": 160,
+  "total": 157,
   "days": [
-    {
-      "date": "2026-10-23",
-      "count": 7
-    },
     {
       "date": "2026-10-24",
       "count": 6
@@ -169,6 +165,10 @@
     },
     {
       "date": "2026-12-03",
+      "count": 4
+    },
+    {
+      "date": "2026-12-04",
       "count": 4
     }
   ],
