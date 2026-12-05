@@ -1,7 +1,18 @@
 {
-  "generatedAt": "2026-12-05T18:55:49.173Z",
+  "generatedAt": "2026-12-05T22:47:33.180Z",
   "user": "Takamiya-reborn",
   "repos": [
+    {
+      "name": "takamiya-reborn.github.io",
+      "description": "Personal page",
+      "html_url": "https://github.com/Takamiya-reborn/takamiya-reborn.github.io",
+      "homepage": "https://takamiya-reborn.github.io/",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-05T18:55:50Z",
+      "language": "Vue",
+      "topics": []
+    },
     {
       "name": "Auto-Chaldea",
       "description": "Fate/GO 辅助工具",
@@ -16,17 +27,6 @@
         "game-scripts",
         "opencv"
       ]
-    },
-    {
-      "name": "takamiya-reborn.github.io",
-      "description": "Personal page",
-      "html_url": "https://github.com/Takamiya-reborn/takamiya-reborn.github.io",
-      "homepage": "https://takamiya-reborn.github.io/",
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-12-05T08:17:43Z",
-      "language": "Vue",
-      "topics": []
     },
     {
       "name": "UHelper100",
