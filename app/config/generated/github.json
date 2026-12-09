@@ -1,12 +1,8 @@
 {
-  "generatedAt": "2026-12-08T22:03:18.208Z",
+  "generatedAt": "2026-12-09T02:04:21.501Z",
   "user": "Takamiya-reborn",
-  "total": 173,
+  "total": 171,
   "days": [
-    {
-      "date": "2026-10-28",
-      "count": 2
-    },
     {
       "date": "2026-10-29",
       "count": 8
@@ -170,6 +166,10 @@
     {
       "date": "2026-12-08",
       "count": 6
+    },
+    {
+      "date": "2026-12-09",
+      "count": 0
     }
   ],
   "languages": [
