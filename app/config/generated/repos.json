@@ -1,26 +1,15 @@
 {
-  "generatedAt": "2026-12-16T07:45:49.218Z",
+  "generatedAt": "2026-12-16T11:53:25.292Z",
   "user": "Takamiya-reborn",
   "repos": [
     {
-      "name": "takamiya-reborn.github.io",
-      "description": "Personal page",
-      "html_url": "https://github.com/Takamiya-reborn/takamiya-reborn.github.io",
-      "homepage": "https://takamiya-reborn.github.io/",
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-12-16T04:51:15Z",
-      "language": "Vue",
-      "topics": []
-    },
-    {
       "name": "SIREN",
-      "description": "碧蓝航线(Azur Lane)皮肤查看工具，只需游戏下载所有资源文件即可，无需拥有",
+      "description": "碧蓝航线(Azur Lane)皮肤查看工具，只需游戏下载所有资源文件即可，解决没有角色想玩皮肤的问题",
       "html_url": "https://github.com/Takamiya-reborn/SIREN",
       "homepage": "",
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-12-16T03:50:46Z",
+      "pushed_at": "2026-12-16T09:27:32Z",
       "language": "JavaScript",
       "topics": [
         "android",
@@ -28,6 +17,28 @@
         "l2d",
         "spine"
       ]
+    },
+    {
+      "name": "Takamiya-reborn",
+      "description": "I came back from hell",
+      "html_url": "https://github.com/Takamiya-reborn/Takamiya-reborn",
+      "homepage": null,
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-16T07:49:57Z",
+      "language": null,
+      "topics": []
+    },
+    {
+      "name": "takamiya-reborn.github.io",
+      "description": "Personal page",
+      "html_url": "https://github.com/Takamiya-reborn/takamiya-reborn.github.io",
+      "homepage": "https://takamiya-reborn.github.io/",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-16T07:45:50Z",
+      "language": "Vue",
+      "topics": []
     },
     {
       "name": "Auto-Chaldea",
@@ -95,17 +106,6 @@
       "archived": false,
       "pushed_at": "2026-11-12T14:46:16Z",
       "language": "Python",
-      "topics": []
-    },
-    {
-      "name": "Takamiya-reborn",
-      "description": "I came back from hell",
-      "html_url": "https://github.com/Takamiya-reborn/Takamiya-reborn",
-      "homepage": null,
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-11-12T09:21:40Z",
-      "language": null,
       "topics": []
     },
     {
