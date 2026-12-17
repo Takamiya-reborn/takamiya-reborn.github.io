@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T06:26:20.076Z",
+  "generatedAt": "2026-12-17T16:53:46.190Z",
   "user": "Takamiya-reborn",
-  "total": 167,
+  "total": 178,
   "days": [
     {
       "date": "2026-11-06",
@@ -169,17 +169,17 @@
     },
     {
       "date": "2026-12-17",
-      "count": 0
+      "count": 11
     }
   ],
   "languages": [
     {
-      "name": "Python",
-      "pct": 37
+      "name": "JavaScript",
+      "pct": 39
     },
     {
-      "name": "JavaScript",
-      "pct": 38
+      "name": "Python",
+      "pct": 37
     },
     {
       "name": "Vue",
@@ -191,39 +191,39 @@
     },
     {
       "name": "QML",
-      "pct": 4
+      "pct": 3
     }
   ],
   "prs": [
     {
-      "repo": "fireinrain/asmr-downloader",
-      "url": "https://github.com/fireinrain/asmr-downloader/pull/65",
-      "number": 65,
-      "title": "fix: count audio files recursively for track count log",
+      "repo": "Takamiya-reborn/SIREN",
+      "url": "https://github.com/Takamiya-reborn/SIREN/pull/5",
+      "number": 5,
+      "title": "docs: revise",
       "state": "MERGED",
-      "date": "2026-11-07T15:26:54Z",
-      "additions": 31,
-      "deletions": 1
+      "date": "2026-12-17T14:51:09Z",
+      "additions": 4,
+      "deletions": 6
     },
     {
-      "repo": "fireinrain/asmr-downloader",
-      "url": "https://github.com/fireinrain/asmr-downloader/pull/64",
-      "number": 64,
-      "title": "fix & feat: fix GetUrl logic and add \"ping\" cmd",
+      "repo": "Takamiya-reborn/SIREN",
+      "url": "https://github.com/Takamiya-reborn/SIREN/pull/4",
+      "number": 4,
+      "title": "feat: generate skin catalog on device instead of shipping it",
       "state": "MERGED",
-      "date": "2026-10-31T14:18:47Z",
-      "additions": 161,
-      "deletions": 57
+      "date": "2026-12-17T13:24:49Z",
+      "additions": 438,
+      "deletions": 4019
     },
     {
-      "repo": "fireinrain/asmr-downloader",
-      "url": "https://github.com/fireinrain/asmr-downloader/pull/63",
-      "number": 63,
-      "title": "fix: prefer HOME config while supporting local config",
+      "repo": "Takamiya-reborn/SIREN",
+      "url": "https://github.com/Takamiya-reborn/SIREN/pull/3",
+      "number": 3,
+      "title": "feat: decode device sharecfgdata tables into the catalog pipeline",
       "state": "MERGED",
-      "date": "2026-10-12T18:21:00Z",
-      "additions": 20,
-      "deletions": 24
+      "date": "2026-12-17T08:51:12Z",
+      "additions": 2658,
+      "deletions": 710
     }
   ]
 }
