@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-19T05:39:10.566Z",
+  "generatedAt": "2026-12-19T15:35:28.853Z",
   "user": "Takamiya-reborn",
-  "total": 175,
+  "total": 183,
   "days": [
     {
       "date": "2026-11-08",
@@ -165,21 +165,21 @@
     },
     {
       "date": "2026-12-18",
-      "count": 2
+      "count": 7
     },
     {
       "date": "2026-12-19",
-      "count": 0
+      "count": 3
     }
   ],
   "languages": [
     {
       "name": "JavaScript",
-      "pct": 39
+      "pct": 41
     },
     {
       "name": "Python",
-      "pct": 37
+      "pct": 36
     },
     {
       "name": "Vue",
@@ -187,7 +187,7 @@
     },
     {
       "name": "TypeScript",
-      "pct": 10
+      "pct": 9
     },
     {
       "name": "QML",
@@ -195,6 +195,16 @@
     }
   ],
   "prs": [
+    {
+      "repo": "Takamiya-reborn/SIREN",
+      "url": "https://github.com/Takamiya-reborn/SIREN/pull/6",
+      "number": 6,
+      "title": "Feat/static",
+      "state": "MERGED",
+      "date": "2026-12-19T14:23:17Z",
+      "additions": 3390,
+      "deletions": 279
+    },
     {
       "repo": "Takamiya-reborn/SIREN",
       "url": "https://github.com/Takamiya-reborn/SIREN/pull/5",
@@ -214,16 +224,6 @@
       "date": "2026-12-17T13:24:49Z",
       "additions": 438,
       "deletions": 4019
-    },
-    {
-      "repo": "Takamiya-reborn/SIREN",
-      "url": "https://github.com/Takamiya-reborn/SIREN/pull/3",
-      "number": 3,
-      "title": "feat: decode device sharecfgdata tables into the catalog pipeline",
-      "state": "MERGED",
-      "date": "2026-12-17T08:51:12Z",
-      "additions": 2658,
-      "deletions": 710
     }
   ]
 }
