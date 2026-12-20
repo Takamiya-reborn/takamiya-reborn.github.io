@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T15:48:01.922Z",
+  "generatedAt": "2026-12-20T20:15:52.766Z",
   "user": "Takamiya-reborn",
   "total": 182,
   "days": [
@@ -197,6 +197,16 @@
   "prs": [
     {
       "repo": "Takamiya-reborn/SIREN",
+      "url": "https://github.com/Takamiya-reborn/SIREN/pull/8",
+      "number": 8,
+      "title": "Feat/filter by ship",
+      "state": "MERGED",
+      "date": "2026-12-20T19:26:32Z",
+      "additions": 708,
+      "deletions": 107
+    },
+    {
+      "repo": "Takamiya-reborn/SIREN",
       "url": "https://github.com/Takamiya-reborn/SIREN/pull/6",
       "number": 6,
       "title": "Feat/static",
@@ -214,16 +224,6 @@
       "date": "2026-12-17T14:51:09Z",
       "additions": 4,
       "deletions": 6
-    },
-    {
-      "repo": "Takamiya-reborn/SIREN",
-      "url": "https://github.com/Takamiya-reborn/SIREN/pull/4",
-      "number": 4,
-      "title": "feat: generate skin catalog on device instead of shipping it",
-      "state": "MERGED",
-      "date": "2026-12-17T13:24:49Z",
-      "additions": 438,
-      "deletions": 4019
     }
   ]
 }
