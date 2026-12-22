@@ -1,12 +1,8 @@
 {
-  "generatedAt": "2026-12-21T23:13:42.420Z",
+  "generatedAt": "2026-12-22T06:57:44.963Z",
   "user": "Takamiya-reborn",
-  "total": 181,
+  "total": 175,
   "days": [
-    {
-      "date": "2026-11-10",
-      "count": 6
-    },
     {
       "date": "2026-11-11",
       "count": 4
@@ -170,16 +166,20 @@
     {
       "date": "2026-12-21",
       "count": 7
+    },
+    {
+      "date": "2026-12-22",
+      "count": 0
     }
   ],
   "languages": [
     {
       "name": "JavaScript",
-      "pct": 41
+      "pct": 43
     },
     {
       "name": "Python",
-      "pct": 36
+      "pct": 34
     },
     {
       "name": "Vue",

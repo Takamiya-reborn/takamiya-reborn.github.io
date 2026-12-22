@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T23:13:43.038Z",
+  "generatedAt": "2026-12-22T06:57:45.711Z",
   "user": "Takamiya-reborn",
   "repos": [
     {
@@ -9,7 +9,7 @@
       "homepage": "https://takamiya-reborn.github.io/",
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-12-21T19:55:59Z",
+      "pushed_at": "2026-12-21T23:13:44Z",
       "language": "Vue",
       "topics": []
     },
@@ -118,20 +118,6 @@
       "pushed_at": "2026-11-12T14:46:16Z",
       "language": "Python",
       "topics": []
-    },
-    {
-      "name": "Uxplorer",
-      "description": "一个基于 PySide6 的 Windows 文件浏览器，专注浏览 C:\\Users 下的用户目录，并为每个目录标注手动更改的风险等级——高危、存疑、安全，帮助你判断哪些东西能动、哪些千万别碰。",
-      "html_url": "https://github.com/Takamiya-reborn/Uxplorer",
-      "homepage": "",
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-11-12T08:14:16Z",
-      "language": "Python",
-      "topics": [
-        "file-management",
-        "windows"
-      ]
     },
     {
       "name": "Hello-YOLO",
