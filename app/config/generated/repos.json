@@ -1,7 +1,18 @@
 {
-  "generatedAt": "2026-12-23T17:31:40.704Z",
+  "generatedAt": "2026-12-23T21:29:53.391Z",
   "user": "Takamiya-reborn",
   "repos": [
+    {
+      "name": "takamiya-reborn.github.io",
+      "description": "Personal page",
+      "html_url": "https://github.com/Takamiya-reborn/takamiya-reborn.github.io",
+      "homepage": "https://takamiya-reborn.github.io/",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-23T17:31:42Z",
+      "language": "Vue",
+      "topics": []
+    },
     {
       "name": "Kodkod",
       "description": "自造小轮子加速github",
@@ -11,17 +22,6 @@
       "archived": false,
       "pushed_at": "2026-12-23T15:23:10Z",
       "language": "Go",
-      "topics": []
-    },
-    {
-      "name": "takamiya-reborn.github.io",
-      "description": "Personal page",
-      "html_url": "https://github.com/Takamiya-reborn/takamiya-reborn.github.io",
-      "homepage": "https://takamiya-reborn.github.io/",
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-12-23T06:26:33Z",
-      "language": "Vue",
       "topics": []
     },
     {
