@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-23T06:26:32.276Z",
+  "generatedAt": "2026-12-23T17:31:40.077Z",
   "user": "Takamiya-reborn",
-  "total": 179,
+  "total": 200,
   "days": [
     {
       "date": "2026-11-12",
@@ -169,13 +169,13 @@
     },
     {
       "date": "2026-12-23",
-      "count": 3
+      "count": 24
     }
   ],
   "languages": [
     {
       "name": "JavaScript",
-      "pct": 43
+      "pct": 42
     },
     {
       "name": "Python",
@@ -190,8 +190,8 @@
       "pct": 9
     },
     {
-      "name": "QML",
-      "pct": 3
+      "name": "Go",
+      "pct": 4
     }
   ],
   "prs": [
