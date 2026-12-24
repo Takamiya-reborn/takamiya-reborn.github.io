@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T06:36:10.444Z",
+  "generatedAt": "2026-12-24T17:25:27.338Z",
   "games": {
     "Terraria": {
       "playtimeMinutes": 35887,
@@ -10,7 +10,7 @@
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/105600/capsule_184x69.jpg"
     },
     "Don't Starve Together": {
-      "playtimeMinutes": 18745,
+      "playtimeMinutes": 18748,
       "achievements": null,
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/322330/capsule_184x69.jpg"
     },
