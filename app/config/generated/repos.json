@@ -1,18 +1,7 @@
 {
-  "generatedAt": "2026-12-26T06:30:50.898Z",
+  "generatedAt": "2026-12-26T16:37:37.223Z",
   "user": "Takamiya-reborn",
   "repos": [
-    {
-      "name": "Offibot",
-      "description": "基于python-docx/openpyxl/python-pptx开发的命令行 Office AI 助手",
-      "html_url": "https://github.com/Takamiya-reborn/Offibot",
-      "homepage": "",
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-12-26T04:04:37Z",
-      "language": "Python",
-      "topics": []
-    },
     {
       "name": "Kodkod",
       "description": "自造小轮子加速github",
@@ -20,8 +9,19 @@
       "homepage": "",
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-12-26T04:03:35Z",
+      "pushed_at": "2026-12-26T13:59:45Z",
       "language": "Go",
+      "topics": []
+    },
+    {
+      "name": "Offibot",
+      "description": "Office MCP 服务器:为 AI 客户端提供 Word / Excel / PowerPoint 文件操作工具",
+      "html_url": "https://github.com/Takamiya-reborn/Offibot",
+      "homepage": "",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-26T13:53:48Z",
+      "language": "Python",
       "topics": []
     },
     {
@@ -31,7 +31,7 @@
       "homepage": "https://takamiya-reborn.github.io/",
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-12-25T21:30:43Z",
+      "pushed_at": "2026-12-26T06:30:52Z",
       "language": "Vue",
       "topics": []
     },
