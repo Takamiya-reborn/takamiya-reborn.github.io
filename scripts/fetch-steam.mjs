@@ -3,7 +3,7 @@
 // 用法：STEAM_API_KEY=xxx node scripts/fetch-steam.mjs
 // Key 只存在于运行环境（GitHub Actions Secrets），不会进入仓库
 
-import { readFile, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 
 // SteamID64 是公开信息，非机密；与 site.ts 社交链接里的保持一致
 const STEAM_ID64 = "76561199163260767";
@@ -98,11 +98,21 @@ for (const entry of steamEntries) {
     console.warn(`成就查询失败 ${lookupName}:`, err.message);
   }
 
+  // capsule 图 184x69 落盘自托管：Steam CDN 域名可达性差（尤其是国内访问者），
+  // 热链会随机裂图；图是公开资源且基本不变，重复覆盖同路径即可
+  await mkdir(new URL("../public/steam/", import.meta.url), { recursive: true });
+  const imageUrl = `https://cdn.akamai.steamstatic.com/steam/apps/${appid}/capsule_184x69.jpg`;
+  const imgRes = await fetch(imageUrl);
+  if (!imgRes.ok) throw new Error(`下载 capsule 图失败 ${appid}: HTTP ${imgRes.status}`);
+  await writeFile(
+    new URL(`../public/steam/${appid}.jpg`, import.meta.url),
+    Buffer.from(await imgRes.arrayBuffer()),
+  );
+
   games[entry.title] = {
     playtimeMinutes: playtimes.get(appid) ?? null,
     achievements,
-    // Steam CDN 公开资源，无需鉴权：capsule 图 184x69，直接热链，前端作压暗背景
-    cover: `https://cdn.cloudflare.steamstatic.com/steam/apps/${appid}/capsule_184x69.jpg`,
+    cover: `/steam/${appid}.jpg`,
   };
   console.log(
     `✓ ${entry.title}: 时长 ${games[entry.title].playtimeMinutes ?? "-"} 分钟, 成就 ${
