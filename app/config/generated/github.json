@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-28T07:16:06.800Z",
+  "generatedAt": "2026-12-28T21:05:43.789Z",
   "user": "Takamiya-reborn",
-  "total": 212,
+  "total": 226,
   "days": [
     {
       "date": "2026-11-17",
@@ -153,11 +153,11 @@
     },
     {
       "date": "2026-12-24",
-      "count": 11
+      "count": 12
     },
     {
       "date": "2026-12-25",
-      "count": 7
+      "count": 11
     },
     {
       "date": "2026-12-26",
@@ -169,17 +169,17 @@
     },
     {
       "date": "2026-12-28",
-      "count": 0
+      "count": 9
     }
   ],
   "languages": [
     {
       "name": "JavaScript",
-      "pct": 40
+      "pct": 41
     },
     {
       "name": "Python",
-      "pct": 36
+      "pct": 35
     },
     {
       "name": "Vue",
@@ -195,6 +195,16 @@
     }
   ],
   "prs": [
+    {
+      "repo": "Takamiya-reborn/SIREN",
+      "url": "https://github.com/Takamiya-reborn/SIREN/pull/11",
+      "number": 11,
+      "title": "Fix/align voice",
+      "state": "MERGED",
+      "date": "2026-12-28T13:38:54Z",
+      "additions": 1659,
+      "deletions": 111
+    },
     {
       "repo": "Takamiya-reborn/SIREN",
       "url": "https://github.com/Takamiya-reborn/SIREN/pull/8",
@@ -214,16 +224,6 @@
       "date": "2026-12-19T14:23:17Z",
       "additions": 3390,
       "deletions": 279
-    },
-    {
-      "repo": "Takamiya-reborn/SIREN",
-      "url": "https://github.com/Takamiya-reborn/SIREN/pull/5",
-      "number": 5,
-      "title": "docs: revise",
-      "state": "MERGED",
-      "date": "2026-12-17T14:51:09Z",
-      "additions": 4,
-      "deletions": 6
     }
   ]
 }
