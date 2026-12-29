@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-29T00:46:35.240Z",
+  "generatedAt": "2026-12-29T07:35:34.891Z",
   "user": "Takamiya-reborn",
-  "total": 223,
+  "total": 230,
   "days": [
     {
       "date": "2026-11-18",
@@ -169,7 +169,7 @@
     },
     {
       "date": "2026-12-29",
-      "count": 0
+      "count": 7
     }
   ],
   "languages": [
@@ -197,6 +197,16 @@
   "prs": [
     {
       "repo": "Takamiya-reborn/SIREN",
+      "url": "https://github.com/Takamiya-reborn/SIREN/pull/12",
+      "number": 12,
+      "title": "Fix/orphan cache",
+      "state": "MERGED",
+      "date": "2026-12-29T03:59:53Z",
+      "additions": 506,
+      "deletions": 110
+    },
+    {
+      "repo": "Takamiya-reborn/SIREN",
       "url": "https://github.com/Takamiya-reborn/SIREN/pull/11",
       "number": 11,
       "title": "Fix/align voice",
@@ -214,16 +224,6 @@
       "date": "2026-12-20T19:26:32Z",
       "additions": 708,
       "deletions": 107
-    },
-    {
-      "repo": "Takamiya-reborn/SIREN",
-      "url": "https://github.com/Takamiya-reborn/SIREN/pull/6",
-      "number": 6,
-      "title": "Feat/static",
-      "state": "MERGED",
-      "date": "2026-12-19T14:23:17Z",
-      "additions": 3390,
-      "deletions": 279
     }
   ]
 }
