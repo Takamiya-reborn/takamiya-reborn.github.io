@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:35:35.343Z",
+  "generatedAt": "2026-12-29T18:16:08.694Z",
   "user": "Takamiya-reborn",
   "repos": [
     {
@@ -9,8 +9,19 @@
       "homepage": "",
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-12-29T06:41:13Z",
+      "pushed_at": "2026-12-29T10:02:35Z",
       "language": "Python",
+      "topics": []
+    },
+    {
+      "name": "takamiya-reborn.github.io",
+      "description": "Personal page",
+      "html_url": "https://github.com/Takamiya-reborn/takamiya-reborn.github.io",
+      "homepage": "https://takamiya-reborn.github.io/",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-29T07:35:36Z",
+      "language": "Vue",
       "topics": []
     },
     {
@@ -38,17 +49,6 @@
       "archived": false,
       "pushed_at": "2026-12-29T03:20:56Z",
       "language": "Go",
-      "topics": []
-    },
-    {
-      "name": "takamiya-reborn.github.io",
-      "description": "Personal page",
-      "html_url": "https://github.com/Takamiya-reborn/takamiya-reborn.github.io",
-      "homepage": "https://takamiya-reborn.github.io/",
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-12-29T00:46:37Z",
-      "language": "Vue",
       "topics": []
     },
     {
