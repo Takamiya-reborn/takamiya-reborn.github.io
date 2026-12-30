@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-30T07:03:46.826Z",
+  "generatedAt": "2026-12-30T17:58:15.073Z",
   "user": "Takamiya-reborn",
-  "total": 232,
+  "total": 237,
   "days": [
     {
       "date": "2026-11-19",
@@ -169,17 +169,17 @@
     },
     {
       "date": "2026-12-30",
-      "count": 2
+      "count": 7
     }
   ],
   "languages": [
     {
       "name": "JavaScript",
-      "pct": 40
+      "pct": 41
     },
     {
       "name": "Python",
-      "pct": 36
+      "pct": 35
     },
     {
       "name": "Vue",
@@ -197,33 +197,33 @@
   "prs": [
     {
       "repo": "Takamiya-reborn/SIREN",
-      "url": "https://github.com/Takamiya-reborn/SIREN/pull/12",
-      "number": 12,
-      "title": "Fix/orphan cache",
+      "url": "https://github.com/Takamiya-reborn/SIREN/pull/16",
+      "number": 16,
+      "title": "Fix/bake namecode placeholder",
       "state": "MERGED",
-      "date": "2026-12-29T03:59:53Z",
-      "additions": 506,
-      "deletions": 110
+      "date": "2026-12-30T17:27:40Z",
+      "additions": 99,
+      "deletions": 39
     },
     {
       "repo": "Takamiya-reborn/SIREN",
-      "url": "https://github.com/Takamiya-reborn/SIREN/pull/11",
-      "number": 11,
-      "title": "Fix/align voice",
+      "url": "https://github.com/Takamiya-reborn/SIREN/pull/15",
+      "number": 15,
+      "title": "Feat/stage quality",
       "state": "MERGED",
-      "date": "2026-12-28T13:38:54Z",
-      "additions": 1659,
-      "deletions": 111
+      "date": "2026-12-30T16:46:03Z",
+      "additions": 654,
+      "deletions": 38
     },
     {
       "repo": "Takamiya-reborn/SIREN",
-      "url": "https://github.com/Takamiya-reborn/SIREN/pull/8",
-      "number": 8,
-      "title": "Feat/filter by ship",
+      "url": "https://github.com/Takamiya-reborn/SIREN/pull/14",
+      "number": 14,
+      "title": "feat: add stage settings dialog with dev mode and zone frame toggles",
       "state": "MERGED",
-      "date": "2026-12-20T19:26:32Z",
-      "additions": 708,
-      "deletions": 107
+      "date": "2026-12-30T14:43:22Z",
+      "additions": 228,
+      "deletions": 47
     }
   ]
 }
