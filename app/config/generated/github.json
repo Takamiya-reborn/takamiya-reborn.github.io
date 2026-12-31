@@ -1,12 +1,8 @@
 {
-  "generatedAt": "2026-12-30T22:24:18.330Z",
+  "generatedAt": "2026-12-31T07:07:46.209Z",
   "user": "Takamiya-reborn",
-  "total": 237,
+  "total": 262,
   "days": [
-    {
-      "date": "2026-11-19",
-      "count": 3
-    },
     {
       "date": "2026-11-20",
       "count": 5
@@ -170,6 +166,10 @@
     {
       "date": "2026-12-30",
       "count": 7
+    },
+    {
+      "date": "2026-12-31",
+      "count": 28
     }
   ],
   "languages": [
@@ -197,6 +197,16 @@
   "prs": [
     {
       "repo": "Takamiya-reborn/SIREN",
+      "url": "https://github.com/Takamiya-reborn/SIREN/pull/19",
+      "number": 19,
+      "title": "Perf/startup sidebar batch",
+      "state": "MERGED",
+      "date": "2026-12-31T07:00:14Z",
+      "additions": 902,
+      "deletions": 182
+    },
+    {
+      "repo": "Takamiya-reborn/SIREN",
       "url": "https://github.com/Takamiya-reborn/SIREN/pull/18",
       "number": 18,
       "title": "Feat/sidebar thumb sort",
@@ -214,16 +224,6 @@
       "date": "2026-12-30T18:43:33Z",
       "additions": 614,
       "deletions": 154
-    },
-    {
-      "repo": "Takamiya-reborn/SIREN",
-      "url": "https://github.com/Takamiya-reborn/SIREN/pull/16",
-      "number": 16,
-      "title": "Fix/bake namecode placeholder",
-      "state": "MERGED",
-      "date": "2026-12-30T17:27:40Z",
-      "additions": 99,
-      "deletions": 39
     }
   ]
 }
