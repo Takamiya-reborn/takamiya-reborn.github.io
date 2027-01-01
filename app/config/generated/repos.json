@@ -1,7 +1,36 @@
 {
-  "generatedAt": "2027-01-01T07:30:17.075Z",
+  "generatedAt": "2027-01-01T18:28:22.482Z",
   "user": "Takamiya-reborn",
   "repos": [
+    {
+      "name": "ebpf-demo",
+      "description": "基于libbpf-bootstrap的 eBPF 学习与性能观测项目。仓库包含上游示例、面向 CPU/磁盘/文件/内存/网络的自定义 eBPF 工具，以及一个Python的 Web 控制台和 Prometheus 可视化监控环境。",
+      "html_url": "https://github.com/Takamiya-reborn/ebpf-demo",
+      "homepage": "",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2027-01-01T15:13:40Z",
+      "language": "C",
+      "topics": [
+        "ebpf",
+        "fastapi",
+        "prometheus"
+      ]
+    },
+    {
+      "name": "DrPaper",
+      "description": "CS论文写作 Agent",
+      "html_url": "https://github.com/Takamiya-reborn/DrPaper",
+      "homepage": "",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2027-01-01T10:49:10Z",
+      "language": "Python",
+      "topics": [
+        "agent",
+        "arxiv"
+      ]
+    },
     {
       "name": "Offibot",
       "description": "Office MCP 服务器:为 AI 客户端提供 Word / Excel / PowerPoint 文件操作工具",
@@ -9,19 +38,19 @@
       "homepage": "",
       "fork": false,
       "archived": false,
-      "pushed_at": "2027-01-01T07:01:50Z",
+      "pushed_at": "2027-01-01T10:14:18Z",
       "language": "Python",
       "topics": []
     },
     {
-      "name": "takamiya-reborn.github.io",
-      "description": "Personal page",
-      "html_url": "https://github.com/Takamiya-reborn/takamiya-reborn.github.io",
-      "homepage": "https://takamiya-reborn.github.io/",
+      "name": "DrPaperSeed",
+      "description": null,
+      "html_url": "https://github.com/Takamiya-reborn/DrPaperSeed",
+      "homepage": null,
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-12-31T22:06:57Z",
-      "language": "Vue",
+      "pushed_at": "2027-01-01T10:04:42Z",
+      "language": "Jinja",
       "topics": []
     },
     {
@@ -31,7 +60,7 @@
       "homepage": "",
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-12-31T07:34:02Z",
+      "pushed_at": "2027-01-01T08:59:02Z",
       "language": "JavaScript",
       "topics": [
         "android",
@@ -39,6 +68,17 @@
         "l2d",
         "spine"
       ]
+    },
+    {
+      "name": "takamiya-reborn.github.io",
+      "description": "Personal page",
+      "html_url": "https://github.com/Takamiya-reborn/takamiya-reborn.github.io",
+      "homepage": "https://takamiya-reborn.github.io/",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2027-01-01T07:30:18Z",
+      "language": "Vue",
+      "topics": []
     },
     {
       "name": "Kodkod",
@@ -50,20 +90,6 @@
       "pushed_at": "2026-12-30T17:36:58Z",
       "language": "Go",
       "topics": []
-    },
-    {
-      "name": "DrPaper",
-      "description": "CS论文写作 Agent",
-      "html_url": "https://github.com/Takamiya-reborn/DrPaper",
-      "homepage": "",
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-12-24T08:37:27Z",
-      "language": "Python",
-      "topics": [
-        "agent",
-        "arxiv"
-      ]
     },
     {
       "name": "NFFHotline",
@@ -147,21 +173,6 @@
         "linalg",
         "manim",
         "math"
-      ]
-    },
-    {
-      "name": "ebpf-demo",
-      "description": "基于libbpf-bootstrap的 eBPF 学习与性能观测项目。仓库包含上游示例、面向 CPU/磁盘/文件/内存/网络的自定义 eBPF 工具，以及一个Python的 Web 控制台和 Prometheus 可视化监控环境。",
-      "html_url": "https://github.com/Takamiya-reborn/ebpf-demo",
-      "homepage": "",
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-11-12T08:10:44Z",
-      "language": "C",
-      "topics": [
-        "ebpf",
-        "fastapi",
-        "prometheus"
       ]
     },
     {
