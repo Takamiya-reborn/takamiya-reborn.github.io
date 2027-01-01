@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-31T22:06:52.105Z",
+  "generatedAt": "2027-01-01T07:30:13.547Z",
   "games": {
     "Terraria": {
-      "playtimeMinutes": 39379,
+      "playtimeMinutes": 39384,
       "achievements": {
         "unlocked": 137,
         "total": 137
@@ -10,7 +10,7 @@
       "cover": "/steam/105600.jpg"
     },
     "Don't Starve Together": {
-      "playtimeMinutes": 18761,
+      "playtimeMinutes": 18762,
       "achievements": null,
       "cover": "/steam/322330.jpg"
     },
