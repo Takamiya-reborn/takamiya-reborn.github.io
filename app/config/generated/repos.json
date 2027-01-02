@@ -1,7 +1,21 @@
 {
-  "generatedAt": "2027-01-01T22:25:46.007Z",
+  "generatedAt": "2027-01-02T06:57:55.231Z",
   "user": "Takamiya-reborn",
   "repos": [
+    {
+      "name": "DrPaper",
+      "description": "CS论文写作 Agent",
+      "html_url": "https://github.com/Takamiya-reborn/DrPaper",
+      "homepage": "",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2027-01-02T06:39:33Z",
+      "language": "Python",
+      "topics": [
+        "agent",
+        "arxiv"
+      ]
+    },
     {
       "name": "takamiya-reborn.github.io",
       "description": "Personal page",
@@ -9,7 +23,7 @@
       "homepage": "https://takamiya-reborn.github.io/",
       "fork": false,
       "archived": false,
-      "pushed_at": "2027-01-01T18:28:23Z",
+      "pushed_at": "2027-01-01T22:25:47Z",
       "language": "Vue",
       "topics": []
     },
@@ -26,20 +40,6 @@
         "ebpf",
         "fastapi",
         "prometheus"
-      ]
-    },
-    {
-      "name": "DrPaper",
-      "description": "CS论文写作 Agent",
-      "html_url": "https://github.com/Takamiya-reborn/DrPaper",
-      "homepage": "",
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2027-01-01T10:49:10Z",
-      "language": "Python",
-      "topics": [
-        "agent",
-        "arxiv"
       ]
     },
     {
